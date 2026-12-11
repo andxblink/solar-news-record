@@ -1,0 +1,35 @@
+{
+  "README.md": {
+    "terms": "CC BY 4.0 for original publisher material."
+  },
+  "events/.gitkeep": {
+    "terms": "CC BY 4.0 for original editorial data."
+  },
+  "manifest.sha256": {
+    "terms": "CC BY 4.0 for original publisher material."
+  },
+  "records/.gitkeep": {
+    "terms": "CC BY 4.0 for original editorial data."
+  },
+  "release-events/.gitkeep": {
+    "terms": "CC BY 4.0 for original editorial data."
+  },
+  "releases/.gitkeep": {
+    "terms": "CC BY 4.0 for original editorial data."
+  },
+  "rights.json": {
+    "terms": "CC BY 4.0 for original publisher material."
+  },
+  "stories/.gitkeep": {
+    "terms": "CC BY 4.0 for original editorial data."
+  },
+  "timestamps/.gitkeep": {
+    "terms": "CC BY 4.0 for original editorial data."
+  },
+  "verification/README.md": {
+    "terms": "CC BY 4.0 for original publisher material."
+  },
+  "verification/signers": {
+    "terms": "CC BY 4.0 for original publisher material."
+  }
+}
