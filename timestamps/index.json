@@ -1,0 +1,13 @@
+{
+  "initial-manifest.sha256": {
+    "calendars": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "sha256": "2711f7e5ad0d33c1fb957b3d54f17c8f2bf7f616bd7def86476008883b24d651",
+    "status": "pending",
+    "target": "timestamps/initial-manifest.sha256"
+  }
+}

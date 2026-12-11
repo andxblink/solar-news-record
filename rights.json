@@ -24,7 +24,16 @@
     "terms": "CC BY 4.0 for original editorial data."
   },
   "timestamps/.gitkeep": {
-    "terms": "CC BY 4.0 for original editorial data."
+    "terms": "OpenTimestamps attestations are supplied by the named calendars. Original editorial metadata is CC BY 4.0."
+  },
+  "timestamps/index.json": {
+    "terms": "OpenTimestamps attestations are supplied by the named calendars. Original editorial metadata is CC BY 4.0."
+  },
+  "timestamps/initial-manifest.sha256": {
+    "terms": "OpenTimestamps attestations are supplied by the named calendars. Original editorial metadata is CC BY 4.0."
+  },
+  "timestamps/initial-manifest.sha256.ots": {
+    "terms": "OpenTimestamps attestations are supplied by the named calendars. Original editorial metadata is CC BY 4.0."
   },
   "verification/README.md": {
     "terms": "CC BY 4.0 for original publisher material."
